@@ -22,7 +22,7 @@ checksum = "e584083d32e05d355f1a49804d19c0487469801e47fe1d407e81ecd499d088be"
 
 [[package]]
 name = "proof-verification-receipt"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "honest-core",
  "lean-trust-scan",

@@ -10,7 +10,7 @@ This crate answers that question for a **bounded mock corpus**. `issue()`
 writes the chain. `verify()` re-walks it. The stored verdict is never
 trusted.
 
-This prototype is unpublished. Root gates and publishes.
+This prototype is published to crates.io as `proof-verification-receipt` 0.1.0. Root gates and publishes.
 
 ## What a pass means on this run
 

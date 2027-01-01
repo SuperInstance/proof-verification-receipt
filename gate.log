@@ -1,0 +1,125 @@
+ROOTGATE proof-verification-receipt msrv=1.70.0 feat=none src=/home/proart/tmp/prose-sweep-proof-verification-receipt/candidate
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+sha256sum: WARNING: 1 line is improperly formatted
+--- prereg md hashes
+d5eb8a3d7c0d526a0e85fb8a7f69713b61ccbc732ae86e8bae221faea2e95326  PRE-REGISTRATION.md
+=== stable_test
+   Compiling weight-journal v0.1.2
+   Compiling honest-core v0.1.2
+   Compiling lean-trust-scan v0.1.6
+   Compiling receipt-ledger v0.1.0
+   Compiling manifest-audit-verifier v0.1.1
+   Compiling proof-verification-receipt v0.1.1 (/home/proart/tmp/rootgate/proof-verification-receipt)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.33s
+     Running unittests src/lib.rs (target/debug/deps/proof_verification_receipt-80efa9e8388e7a7d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/issue_verify.rs (target/debug/deps/issue_verify-27a96ba46d41f2ef)
+
+running 3 tests
+test stored_verdict_mismatch_is_refused ... ok
+test two_number_companions_on_clean ... ok
+test issue_then_verify_clean ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kill.rs (target/debug/deps/kill-cf389ecb9c6bc8fb)
+
+running 15 tests
+test k_faithful_request_refuses_uncertified_claim ... ok
+test k_comment_zero_sorry_findings_and_clean_verdict ... ok
+test k_toolchain_non_pin_does_not_accept ... ok
+test k_lex_coverage_incomplete_verdict_inconclusive ... ok
+test k_megatheorem_undeclared_extra_axiom_refuses ... ok
+test k_native_refuses_under_standard_3 ... ok
+test k_decline_exit_2_is_inconclusive ... ok
+test k_axiom_refuses_and_names_cheat_ax ... ok
+test k_tamper_flipped_export_byte_refuses_and_names_first_bad ... ok
+test k_string_zero_sorry_findings ... ok
+test k_rebuild_byte_exact ... ok
+test k_challenge_placeholder_is_not_a_solution_cheat ... ok
+test k_native_allow_prints_native_beside_the_three ... ok
+test k_env_sorry_ax_in_census_does_not_refuse_clean ... ok
+test k_sorry_refuses_and_names_sorry_ax ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests proof_verification_receipt
+
+running 2 tests
+test src/lib.rs - (line 18) ... ok
+test src/lib.rs - ReadmeDoctests (line 145) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+stable_test_EXIT=0
+=== msrv_test
+warning: unused manifest key: package.autolib
+   Compiling weight-journal v0.1.2
+   Compiling honest-core v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling manifest-audit-verifier v0.1.1
+   Compiling lean-trust-scan v0.1.6
+   Compiling proof-verification-receipt v0.1.1 (/home/proart/tmp/rootgate/proof-verification-receipt)
+    Finished test [unoptimized + debuginfo] target(s) in 5.59s
+     Running unittests src/lib.rs (target/debug/deps/proof_verification_receipt-1ed1deb78d86fc29)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/issue_verify.rs (target/debug/deps/issue_verify-741f5e4d65e282bc)
+
+running 3 tests
+test two_number_companions_on_clean ... ok
+test stored_verdict_mismatch_is_refused ... ok
+test issue_then_verify_clean ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kill.rs (target/debug/deps/kill-3c530c027e454104)
+
+running 15 tests
+test k_faithful_request_refuses_uncertified_claim ... ok
+test k_tamper_flipped_export_byte_refuses_and_names_first_bad ... ok
+test k_string_zero_sorry_findings ... ok
+test k_rebuild_byte_exact ... ok
+test k_lex_coverage_incomplete_verdict_inconclusive ... ok
+test k_megatheorem_undeclared_extra_axiom_refuses ... ok
+test k_native_allow_prints_native_beside_the_three ... ok
+test k_toolchain_non_pin_does_not_accept ... ok
+test k_env_sorry_ax_in_census_does_not_refuse_clean ... ok
+test k_native_refuses_under_standard_3 ... ok
+test k_comment_zero_sorry_findings_and_clean_verdict ... ok
+test k_axiom_refuses_and_names_cheat_ax ... ok
+test k_decline_exit_2_is_inconclusive ... ok
+test k_challenge_placeholder_is_not_a_solution_cheat ... ok
+test k_sorry_refuses_and_names_sorry_ax ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests proof_verification_receipt
+
+running 2 tests
+test src/lib.rs - ReadmeDoctests (line 145) ... ok
+test src/lib.rs - (line 18) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.56s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking honest-core v0.1.2
+    Checking weight-journal v0.1.2
+    Checking lean-trust-scan v0.1.6
+    Checking receipt-ledger v0.1.0
+    Checking manifest-audit-verifier v0.1.1
+    Checking proof-verification-receipt v0.1.1 (/home/proart/tmp/rootgate/proof-verification-receipt)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.79s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY proof-verification-receipt feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

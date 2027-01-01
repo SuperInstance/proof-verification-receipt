@@ -65,8 +65,12 @@ This completion run, 2026-12-31:
 - `cargo fmt --check`: clean
 - `#![forbid(unsafe_code)]`
 - MSRV 1.70, inherited from the four composed organs
-- `publish = false`
-- crates.io `proof-verification-receipt`: HTTP 404
+- `publish = false` (pre-publication gate state)
+- crates.io `proof-verification-receipt`: HTTP 404 (pre-publication gate state)
+
+Subsequent publication: `proof-verification-receipt` 0.1.0 was published to
+crates.io after this completion run. The `publish = false` and HTTP 404 lines
+above record the pre-publication gate state, not the current registry state.
 
 ## Mock scope
 
